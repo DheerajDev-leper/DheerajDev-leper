@@ -23,13 +23,19 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
   <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenRouter-412991?style=for-the-badge&logo=openai&logoColor=white" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 </p>
 
@@ -39,12 +45,12 @@
 
 | Project | Description | Stack |
 |---|---|---|
-| 🎯 [Face-attendance-system](https://github.com/DheerajDev-leper/Face-attendance-system) | Face recognition attendance system using OpenCV LBPH — captures samples, trains a model, and marks attendance in real time via webcam with MySQL integration | Python, OpenCV, Tkinter, MySQL |
-| 📚 [Library_Management_System](https://github.com/DheerajDev-leper/Library_Management_System) | A complete Python-based library management system with backend | Python |
-| 🎬 [Movie-recommendation-system](https://github.com/DheerajDev-leper/Movie-recommendation-system) | A recommendation engine that suggests movies based on user preferences | Python |
-| 🧵 [Threadify](https://github.com/DheerajDev-leper/Threadify) | A web project built with HTML | HTML |
-| 📱 [Social-Share](https://github.com/DheerajDev-leper/Social-Share) | Full-stack social media app with JWT auth, image/video uploads via ImageKit, post creation & deletion | React, FastAPI, PostgreSQL |
-| 📈 [Stock-prediction-portal](https://github.com/DheerajDev-leper/Stock-prediction-portal) | Full-stack stock prediction app that fetches real-time historical data, visualizes trends, and predicts future stock prices | React, Django REST Framework, TensorFlow |
+| 🤖 [SiteNova – AI Website Builder](https://github.com/DheerajDev-leper/AIWebSitebuilder) | AI-powered website builder that generates responsive websites from natural-language prompts, provides live previews, supports AI chat-based editing and manual code editing, and publishes websites to shareable URLs. | React, Vite, Tailwind CSS, Node.js, Express, MongoDB, OpenRouter |
+| 📚 [ExamNotes AI](https://github.com/DheerajDev-leper/ExamNotes) | AI-powered study assistant that generates structured exam notes from topics, with quick revision mode, PDF export, charts, and Mermaid diagrams. | React, Node.js, Express, MongoDB, AI |
+| 🧵 [Threadify](https://github.com/DheerajDev-leper/Threadify) | Full-stack clothing e-commerce platform with product management, shopping functionality, user authentication, cart management, and a responsive interface. | Django, React, PostgreSQL, HTML, CSS, JavaScript |
+| 📱 [Social Share](https://github.com/DheerajDev-leper/Social-Share) | Full-stack social media platform with JWT authentication, post creation and deletion, image/video uploads using ImageKit, and PostgreSQL data management. | React, FastAPI, PostgreSQL |
+| 📈 [Stock Prediction Portal](https://github.com/DheerajDev-leper/Stock-prediction-portal) | Full-stack stock prediction platform that fetches historical market data, visualizes price trends, and uses an LSTM-based TensorFlow model to predict future stock prices. | React, Django REST Framework, TensorFlow |
+| 🎯 [Face Attendance System](https://github.com/DheerajDev-leper/Face-attendance-system) | Face recognition-based attendance system using OpenCV LBPH. Captures facial samples, trains a recognition model, and records attendance in real time through a webcam with MySQL integration. | Python, OpenCV, Tkinter, MySQL |
 
 
 ---
